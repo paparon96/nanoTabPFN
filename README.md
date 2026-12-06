@@ -4,10 +4,12 @@ Train your own small TabPFN in less than 500 LOC and a few minutes.
 
 The purpose of this repository is to be a good starting point for students and researchers that are interested in learning about how TabPFN works under the hood.
 
-Clone the repository, afterwards install dependencies via:
-```
-pip install numpy torch schedulefree h5py scikit-learn openml seaborn
-```
+
+### Setup
+- Install pixi if you dont have it yet (https://docs.modular.com/pixi/)
+- Run `pixi init nanoTabPFN`
+- Start the pixi env in the terminal via `pixi shell`
+- Add the required packages via `pixi add numpy pytorch schedulefree h5py scikit-learn openml seaborn`
 
 ### Our Code
 

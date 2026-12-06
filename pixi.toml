@@ -1,0 +1,17 @@
+[workspace]
+authors = ["paparon96 <aron.pap@barcelonagse.eu>"]
+channels = ["conda-forge"]
+name = "nanoTabPFN"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+numpy = ">=2.5.5,<3"
+pytorch = ">=2.15.0,<3"
+schedulefree = ">=1.4.1,<2"
+h5py = ">=3.16.0,<4"
+scikit-learn = ">=1.9.1,<2"
+openml = ">=0.12.2,<0.13"
+seaborn = ">=0.13.2,<0.14"
