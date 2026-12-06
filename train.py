@@ -172,6 +172,7 @@ class PriorDumpDataLoader(DataLoader):
 
 if __name__ == "__main__":
     device = get_default_device()
+    print(f"Using device: {device}")
     model = NanoTabPFNModel(
         embedding_size=96,
         num_attention_heads=4,
